@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plano de Treinamento Interativo | Analista de Dados</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Chosen Palette: Calm Horizon -->
+    <!-- Application Structure Plan: A Kanban-style board was chosen to represent the 5-day training plan. Each day is a distinct column, and tasks are cards within those columns. This structure provides a clear, visual progression of the training, making it easier to understand the scope of each day and the overall flow. A top navigation bar allows for quick scrolling to any specific day, enhancing usability. This interactive roadmap format is more engaging and intuitive than a static text document, aligning with the goal of making the content easily consumable. -->
+    <!-- Visualization & Content Choices: The primary visualization is the Kanban layout itself, organizing the workflow (Report Info: 5-day training plan -> Goal: Organize -> Viz/Presentation Method: Kanban Board -> Interaction: Clickable navigation for smooth scrolling -> Justification: Intuitive for process-oriented content). Task details are presented in cards with icons (Unicode) for quick recognition. No quantitative data exists in the source, so no charts are needed. The "Permanent Responsibilities" are given a dedicated, distinct section to emphasize their ongoing importance. -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FDFBF8;
+            color: #3D405B;
+        }
+        .snap-x { scroll-snap-type: x mandatory; }
+        .snap-start { scroll-snap-align: start; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .card-gradient { background: linear-gradient(145deg, #ffffff, #F8F4F0); }
+        .btn-nav {
+            transition: all 0.3s ease;
+        }
+        .btn-nav:hover {
+            background-color: #3D405B;
+            color: #FFFFFF;
+        }
+        .btn-nav.active {
+            background-color: #81B29A;
+            color: #FFFFFF;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div class="container mx-auto px-4 py-8 md:py-12">
+        <header class="text-center mb-8 md:mb-12">
+            <h1 class="text-3xl md:text-4xl font-bold text-[#3D405B]">Plano de Treinamento Interativo</h1>
+            <p class="mt-2 text-lg text-[#E07A5F]">Analista de Dados e Relatórios de Marketing</p>
+        </header>
+
+        <div class="bg-white/80 backdrop-blur-sm rounded-xl shadow-sm p-4 sticky top-4 z-10 mb-8">
+            <nav id="nav-menu" class="flex flex-wrap justify-center gap-2">
+            </nav>
+        </div>
+
+        <main id="training-board" class="flex overflow-x-auto pb-8 snap-x no-scrollbar" style="scroll-behavior: smooth;">
+            <div class="flex-shrink-0 w-4 md:w-8 snap-start"></div>
+
+            <!-- Módulo 1 -->
+            <section id="dia1" class="w-11/12 md:w-1/2 lg:w-1/3 xl:w-1/4 flex-shrink-0 snap-start px-2">
+                <div class="bg-[#F4F1DE] rounded-xl p-5 h-full">
+                    <h2 class="text-xl font-bold text-[#3D405B] mb-4">Dia 1: Imersão e Fundamentos</h2>
+                    <div class="space-y-4">
+                        <div class="card-gradient p-4 rounded-lg shadow-sm border border-gray-200">
+                            <h3 class="font-bold text-md text-[#E07A5F]">🎯 Visão Estratégica (1h)</h3>
+                            <ul class="mt-2 list-disc list-inside text-sm text-gray-700 space-y-1">
+                                <li>Entender a importância dos dados para as decisões de Marketing e da diretoria.</li>
+                                <li>Conhecer o organograma das unidades e os responsáveis pelos dados.</li>
+                            </ul>
+                        </div>
+                        <div class="card-gradient p-4 rounded-lg shadow-sm border border-gray-200">
+                            <h3 class="font-bold text-md text-[#E07A5F]">💻 Ferramenta Principal: AppSheet (2h)</h3>
+                            <ul class="mt-2 list-disc list-inside text-sm text-gray-700 space-y-1">
+                                <li>Receber credenciais e fazer o primeiro acesso.</li>
+                                <li>Tour guiado pela interface e planilhas.</li>
+                                <li>Demonstração de preenchimento, regras e erros comuns.</li>
+                            </ul>
+                        </div>
+                        <div class="card-gradient p-4 rounded-lg shadow-sm border border-gray-200">
+                            <h3 class="font-bold text-md text-[#E07A5F]">👥 Definindo Papéis: Preencher vs. Verificar (1h)</h3>
+                            <ul class="mt-2 list-disc list-inside text-sm text-gray-700 space-y-1">
+                                <li><strong>Responsabilidade Direta:</strong> Lançar dados para Sinop, Sorriso, Teixeira de Freitas, Londrina e Ribeirão Preto.</li>
+                                <li><strong>Auditoria:</strong> Validar dados preenchidos pelas outras 8 unidades.</li>
+                            </ul>
+                        </div>
+                         <div class="bg-[#81B29A]/20 p-4 rounded-lg text-center">
+                            <h4 class="font-semibold text-[#3D405B]">🏆 Meta do Dia</h4>
+                            <p class="text-sm text-gray-800 mt-1">Navegar com confiança no AppSheet e compreender a importância e as responsabilidades do cargo.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Módulo 2 -->
+            <section id="dia2" class="w-11/12 md:w-1/2 lg:w-1/3 xl:w-1/4 flex-shrink-0 snap-start px-2">
+                <div class="bg-[#F4F1DE] rounded-xl p-5 h-full">
+                    <h2 class="text-xl font-bold text-[#3D405B] mb-4">Dia 2: A Rotina Diária na Prática</h2>
+                    <div class="space-y-4">
+                        <div class="card-gradient p-4 rounded-lg shadow-sm border border-gray-200">
+                            <h3 class="font-bold text-md text-[#E07A5F]">✍️ Prática de Preenchimento (1h30)</h3>
+                            <ul class="mt-2 list-disc list-inside text-sm text-gray-700 space-y-1">
+                                <li>Preencher planilhas das 5 unidades com supervisão.</li>
+                                <li>Ganhar autonomia e confiança na inserção de dados.</li>
+                            </ul>
+                        </div>
+                        <div class="card-gradient p-4 rounded-lg shadow-sm border border-gray-200">
+                            <h3 class="font-bold text-md text-[#E07A5F]">🔍 Prática de Verificação (1h30)</h3>
+                            <ul class="mt-2 list-disc list-inside text-sm text-gray-700 space-y-1">
+                                <li>Analisar planilhas com erros propositais (dados faltantes, inconsistências).</li>
+                                <li>Aprender a identificar e apontar cada tipo de erro.</li>
+                            </ul>
+                        </div>
+                        <div class="card-gradient p-4 rounded-lg shadow-sm border border-gray-200">
+                            <h3 class="font-bold text-md text-[#E07A5F]">📊 Construção do Relatório Diário (1h)</h3>
+                            <ul class="mt-2 list-disc list-inside text-sm text-gray-700 space-y-1">
+                                <li>Aprender a consolidar dados e usar o template do relatório.</li>
+                                <li>Utilizar ícones ✅ e ⚠️ para status.</li>
+                                <li>Reforçar a importância do prazo das 18h50 e da dupla checagem.</li>
+                            </ul>
+                        </div>
+                        <div class="bg-[#81B29A]/20 p-4 rounded-lg text-center">
+                            <h4 class="font-semibold text-[#3D405B]">🏆 Meta do Dia</h4>
+                            <p class="text-sm text-gray-800 mt-1">Executar o ciclo diário completo com mínima supervisão.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Módulo 3 -->
+            <section id="dia3" class="w-11/12 md:w-1/2 lg:w-1/3 xl:w-1/4 flex-shrink-0 snap-start px-2">
+                <div class="bg-[#F4F1DE] rounded-xl p-5 h-full">
+                    <h2 class="text-xl font-bold text-[#3D405B] mb-4">Dia 3: Consolidando a Semana</h2>
+                     <div class="space-y-4">
+                        <div class="card-gradient p-4 rounded-lg shadow-sm border border-gray-200">
+                            <h3 class="font-bold text-md text-[#E07A5F]">📅 Revisão Semanal e Leads (2h)</h3>
+                            <ul class="mt-2 list-disc list-inside text-sm text-gray-700 space-y-1">
+                                <li>Revisar lançamentos de uma semana inteira.</li>
+                                <li>Aprender a filtrar por período e identificar discrepâncias.</li>
+                                <li>Entender o processo de preenchimento do "lead diário".</li>
+                            </ul>
+                        </div>
+                        <div class="card-gradient p-4 rounded-lg shadow-sm border border-gray-200">
+                            <h3 class="font-bold text-md text-[#E07A5F]">📈 Elaboração do Relatório Semanal (2h)</h3>
+                            <ul class="mt-2 list-disc list-inside text-sm text-gray-700 space-y-1">
+                                <li>Calcular totais e criar comparativos de performance.</li>
+                                <li>Formatar a seção de inconsistências.</li>
+                                <li>Simular como e o que relatar para a gestão de forma objetiva.</li>
+                            </ul>
+                        </div>
+                        <div class="bg-[#81B29A]/20 p-4 rounded-lg text-center mt-auto">
+                            <h4 class="font-semibold text-[#3D405B]">🏆 Meta do Dia</h4>
+                            <p class="text-sm text-gray-800 mt-1">Auditar uma semana de trabalho e gerar o relatório correspondente de forma autônoma.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Módulo 4 -->
+            <section id="dia4" class="w-11/12 md:w-1/2 lg:w-1/3 xl:w-1/4 flex-shrink-0 snap-start px-2">
+                <div class="bg-[#F4F1DE] rounded-xl p-5 h-full">
+                    <h2 class="text-xl font-bold text-[#3D405B] mb-4">Dia 4: Visão de Médio e Longo Prazo</h2>
+                    <div class="space-y-4">
+                        <div class="card-gradient p-4 rounded-lg shadow-sm border border-gray-200">
+                            <h3 class="font-bold text-md text-[#E07A5F]">🗓️ Relatório Quinzenal (1h30)</h3>
+                            <ul class="mt-2 list-disc list-inside text-sm text-gray-700 space-y-1">
+                                <li>Simular o fechamento de uma quinzena.</li>
+                                <li>Extrair totais e aplicar critérios para classificar o desempenho das unidades.</li>
+                            </ul>
+                        </div>
+                        <div class="card-gradient p-4 rounded-lg shadow-sm border border-gray-200">
+                            <h3 class="font-bold text-md text-[#E07A5F]">🈷️ Relatório Mensal (2h30)</h3>
+                            <ul class="mt-2 list-disc list-inside text-sm text-gray-700 space-y-1">
+                                <li>Aprofundar na análise de dados estratégicos.</li>
+                                <li>Realizar análise comparativa (Mês Atual vs. Mês Anterior).</li>
+                                <li>Identificar "Destaques Positivos" e "Negativos" com base na interpretação dos números.</li>
+                            </ul>
+                        </div>
+                        <div class="bg-[#81B29A]/20 p-4 rounded-lg text-center">
+                            <h4 class="font-semibold text-[#3D405B]">🏆 Meta do Dia</h4>
+                            <p class="text-sm text-gray-800 mt-1">Gerar relatórios quinzenais e mensais, incluindo análises básicas.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Módulo 5 -->
+            <section id="dia5" class="w-11/12 md:w-1/2 lg:w-1/3 xl:w-1/4 flex-shrink-0 snap-start px-2">
+                <div class="bg-[#F4F1DE] rounded-xl p-5 h-full">
+                    <h2 class="text-xl font-bold text-[#3D405B] mb-4">Dia 5: Autonomia e Solução de Problemas</h2>
+                    <div class="space-y-4">
+                        <div class="card-gradient p-4 rounded-lg shadow-sm border border-gray-200">
+                            <h3 class="font-bold text-md text-[#E07A5F]">🗣️ Protocolos de Comunicação (2h)</h3>
+                            <ul class="mt-2 list-disc list-inside text-sm text-gray-700 space-y-1">
+                                <li>Simular cenários: AppSheet fora do ar, dados ausentes por dias, erros graves identificados.</li>
+                                <li>Treinar o procedimento correto para cada situação.</li>
+                            </ul>
+                        </div>
+                        <div class="card-gradient p-4 rounded-lg shadow-sm border border-gray-200">
+                            <h3 class="font-bold text-md text-[#E07A5F]">🏅 Desafio Final (2h)</h3>
+                            <ul class="mt-2 list-disc list-inside text-sm text-gray-700 space-y-1">
+                                <li>Executar um processo completo com dados brutos e com erros.</li>
+                                <li>Validar, corrigir, gerar relatório diário e explicar os próximos passos.</li>
+                            </ul>
+                        </div>
+                        <div class="card-gradient p-4 rounded-lg shadow-sm border border-gray-200">
+                            <h3 class="font-bold text-md text-[#E07A5F]">❓ Dúvidas e Próximos Passos (1h)</h3>
+                            <ul class="mt-2 list-disc list-inside text-sm text-gray-700 space-y-1">
+                                <li>Sessão aberta para esclarecer todas as dúvidas.</li>
+                                <li>Alinhar como será o acompanhamento nas próximas semanas.</li>
+                            </ul>
+                        </div>
+                        <div class="bg-[#81B29A]/20 p-4 rounded-lg text-center">
+                            <h4 class="font-semibold text-[#3D405B]">🏆 Meta do Dia</h4>
+                            <p class="text-sm text-gray-800 mt-1">Sentir-se seguro para iniciar as atividades, sabendo o que fazer e a quem recorrer.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="flex-shrink-0 w-4 md:w-8 snap-start"></div>
+        </main>
+        
+        <section class="mt-12">
+             <div class="bg-white rounded-xl shadow-md p-6 md:p-8 border border-gray-200">
+                <h2 class="text-2xl font-bold text-[#3D405B] text-center mb-6">✅ Responsabilidades Permanentes</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+                    <div class="bg-gray-50 p-4 rounded-lg">
+                        <h3 class="font-semibold text-[#E07A5F]">Preenchimento Correto</h3>
+                        <p class="text-sm text-gray-600 mt-1">Garantir o preenchimento pontual das planilhas das 5 unidades sob sua responsabilidade.</p>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg">
+                        <h3 class="font-semibold text-[#E07A5F]">Validação Consistente</h3>
+                        <p class="text-sm text-gray-600 mt-1">Validar as informações inseridas pelas demais unidades listadas.</p>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg">
+                        <h3 class="font-semibold text-[#E07A5F]">Envio Sistemático</h3>
+                        <p class="text-sm text-gray-600 mt-1">Assegurar o envio dos relatórios (diário, semanal, quinzenal, mensal) ao grupo de Marketing.</p>
+                    </div>
+                     <div class="bg-gray-50 p-4 rounded-lg">
+                        <h3 class="font-semibold text-[#E07A5F]">Comunicação Imediata</h3>
+                        <p class="text-sm text-gray-600 mt-1">Comunicar à Gerência de TI qualquer inconsistência, erro ou ausência de dados.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const board = document.getElementById('training-board');
+            const navMenu = document.getElementById('nav-menu');
+            const sections = board.querySelectorAll('section');
+            let navButtons = [];
+
+            sections.forEach((section, index) => {
+                const day = index + 1;
+                const button = document.createElement('button');
+                button.textContent = `Dia ${day}`;
+                button.className = 'btn-nav px-4 py-2 rounded-lg text-sm font-medium border border-gray-200 bg-white';
+                button.dataset.target = section.id;
+                navMenu.appendChild(button);
+                navButtons.push(button);
+
+                button.addEventListener('click', () => {
+                    const targetElement = document.getElementById(button.dataset.target);
+                    if (targetElement) {
+                        board.scrollTo({
+                            left: targetElement.offsetLeft - 40,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            function updateActiveNav() {
+                let currentSectionId = '';
+                sections.forEach(section => {
+                    const rect = section.getBoundingClientRect();
+                    if (rect.left >= 0 && rect.left < window.innerWidth / 2) {
+                        currentSectionId = section.id;
+                    }
+                });
+
+                navButtons.forEach(btn => {
+                    if (btn.dataset.target === currentSectionId) {
+                        btn.classList.add('active');
+                    } else {
+                        btn.classList.remove('active');
+                    }
+                });
+            }
+            
+            board.addEventListener('scroll', updateActiveNav);
+            window.addEventListener('resize', updateActiveNav);
+            updateActiveNav();
+        });
+    </script>
+
+</body>
+</html>
